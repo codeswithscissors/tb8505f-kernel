@@ -1,3 +1,5 @@
+#include "../../../m4u/mt6761/m4u.h"
+#include <linux/scatterlist.h>
 /*
  * Copyright (C) 2015 MediaTek Inc.
  *
