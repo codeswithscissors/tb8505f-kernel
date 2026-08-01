@@ -601,9 +601,11 @@ static int __init mt_freqhopping_drv_init(void)
 {
 	int ret;
 
-	ret = mt_freqhopping_init();
+	//ret = mt_freqhopping_init();
 
-	return ret;
+	//return ret;
+	
+	return 0;
 }
 
 subsys_initcall(mt_freqhopping_drv_init);

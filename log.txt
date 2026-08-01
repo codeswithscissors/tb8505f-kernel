@@ -1,0 +1,188 @@
+make: Entering directory '/home/builder/tb8505f-kernel'
+make[1]: Entering directory '/home/builder/tb8505f-kernel/out'
+arch/arm64/Makefile:27: ld does not support --fix-cortex-a53-843419; kernel may be susceptible to erratum
+  CHK     include/config/kernel.release
+  GEN     ./Makefile
+  CHK     include/generated/uapi/linux/version.h
+  CHK     include/generated/utsrelease.h
+rm -f dtboimg.cfg.tmp
+echo /home/builder/tb8505f-kernel/out/arch/arm64/boot/dts/mediatek/akita_row_wifi.dtb >>dtboimg.cfg.tmp; echo " id=0" >>dtboimg.cfg.tmp; 
+if ! cmp -s dtboimg.cfg.tmp dtboimg.cfg; then \
+	mv dtboimg.cfg.tmp dtboimg.cfg; \
+else \
+	rm dtboimg.cfg.tmp; \
+fi
+  Using .. as source for kernel
+  CC      scripts/mod/empty.o
+  CC      scripts/mod/devicetable-offsets.s
+  MKELF   scripts/mod/elfconfig.h
+  HOSTCC  scripts/mod/modpost.o
+  HOSTCC  scripts/mod/sumversion.o
+  CHK     scripts/mod/devicetable-offsets.h
+  HOSTCC  scripts/mod/file2alias.o
+  HOSTLD  scripts/mod/modpost
+for i in ./arch/arm64/boot/dts/mediatek/akita_row_wifi.dtb; do \
+	../scripts/dtc/ufdt_apply_overlay ./arch/arm64/boot/dts/mediatek/mt6761.dtb $i $i.merge;\
+done
+ufdt_apply_overlay: took 0.000000000 secs
+  CC      kernel/bounds.s
+  CHK     include/generated/timeconst.h
+  CHK     include/generated/bounds.h
+  CC      arch/arm64/kernel/asm-offsets.s
+  CHK     include/generated/asm-offsets.h
+  CALL    ../scripts/checksyscalls.sh
+  CC      init/main.o
+  CHK     include/generated/compile.h
+  CC      init/do_mounts.o
+  CC      init/do_mounts_initrd.o
+  CC      init/do_mounts_dm.o
+  CC      init/noinitramfs.o
+  CC      init/initramfs.o
+  CC      init/calibrate.o
+  CC      arch/arm64/crypto/sha2-ce-glue.o
+  CC      arch/arm64/mm/dma-mapping.o
+  CC      arch/arm64/mm/extable.o
+  CC      arch/arm64/mm/fault.o
+  CC      arch/arm64/mm/init.o
+  CC      init/init_task.o
+  CC      arch/arm64/crypto/aes-ce-cipher-glue.o
+  CC      arch/arm64/crypto/aes-ce-cipher-core.o
+  CC      arch/arm64/kernel/debug-monitors.o
+  CC      kernel/fork.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: init/main.o] Error 127
+make[2]: *** Waiting for unfinished jobs....
+  CC      kernel/exec_domain.o
+  CC      kernel/panic.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: arch/arm64/mm/dma-mapping.o] Error 127
+make[2]: *** Waiting for unfinished jobs....
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: init/do_mounts.o] Error 127
+  CC      arch/arm64/crypto/aes-glue-ce.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:335: arch/arm64/crypto/aes-ce-cipher-glue.o] Error 127
+make[2]: *** Waiting for unfinished jobs....
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:335: arch/arm64/crypto/aes-ce-cipher-core.o] Error 127
+  CC      kernel/cpu.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: init/init_task.o] Error 127
+make[1]: *** [/home/builder/tb8505f-kernel/Makefile:1089: init] Error 2
+make[1]: *** Waiting for unfinished jobs....
+  CC      arch/arm64/kernel/irq.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: arch/arm64/mm/init.o] Error 127
+make[1]: *** [/home/builder/tb8505f-kernel/Makefile:1089: arch/arm64/mm] Error 2
+  CC      kernel/exit.o
+  CC      arch/arm64/kernel/fpsimd.o
+  CC      security/hie/hie.o
+  CC      kernel/softirq.o
+make[1]: *** [/home/builder/tb8505f-kernel/Makefile:1089: arch/arm64/crypto] Error 2
+  CC      kernel/resource.o
+  CC      security/integrity/iint.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: kernel/panic.o] Error 127
+make[2]: *** Waiting for unfinished jobs....
+  CC      security/integrity/integrity_audit.o
+  CC      mm/filemap.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: arch/arm64/kernel/fpsimd.o] Error 127
+make[1]: *** [/home/builder/tb8505f-kernel/Makefile:1089: arch/arm64/kernel] Error 2
+  CC      mm/mempool.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: kernel/fork.o] Error 127
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[3]: *** [../scripts/Makefile.build:335: security/hie/hie.o] Error 127
+make[2]: *** [../scripts/Makefile.build:648: security/hie] Error 2
+make[2]: *** Waiting for unfinished jobs....
+  CC      mm/oom_kill.o
+  CC      fs/open.o
+  CC      mm/maccess.o
+  LD      security/integrity/integrity.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[3]: *** [../scripts/Makefile.build:630: security/integrity/integrity.o] Error 127
+make[2]: *** [../scripts/Makefile.build:648: security/integrity] Error 2
+  CC      fs/read_write.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: kernel/cpu.o] Error 127
+  CC      fs/file_table.o
+  CC      security/keys/gc.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: kernel/softirq.o] Error 127
+  CC      security/keys/key.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: kernel/resource.o] Error 127
+  CC      security/keys/keyring.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: kernel/exit.o] Error 127
+make[1]: *** [/home/builder/tb8505f-kernel/Makefile:1089: kernel] Error 2
+  CC      security/keys/keyctl.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: mm/mempool.o] Error 127
+make[2]: *** Waiting for unfinished jobs....
+  CC      security/keys/permission.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: mm/maccess.o] Error 127
+  CC      fs/super.o
+  CC      security/keys/process_keys.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: mm/filemap.o] Error 127
+  CC      security/keys/request_key.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: fs/file_table.o] Error 127
+make[2]: *** Waiting for unfinished jobs....
+  CC      security/keys/request_key_auth.o
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: mm/oom_kill.o] Error 127
+make[1]: *** [/home/builder/tb8505f-kernel/Makefile:1089: mm] Error 2
+  CC      security/keys/user_defined.o
+  CC      security/keys/compat.o
+In file included from ../include/linux/printk.h:438:0,
+                 from ../include/linux/kernel.h:13,
+                 from ../include/asm-generic/bug.h:13,
+                 from ../arch/arm64/include/asm/bug.h:68,
+                 from ../include/linux/bug.h:4,
+                 from ../include/linux/mmdebug.h:4,
+                 from ../include/linux/gfp.h:4,
+                 from ../include/linux/slab.h:14,
+                 from ../fs/super.c:24:
+../fs/super.c: In function 'generic_shutdown_super':
+../include/linux/dynamic_debug.h:74:16: warning: format '%d' expects argument of type 'int', but argument 4 has type 'long unsigned int' [-Wformat=]
+  static struct _ddebug  __aligned(8)   \
+                ^
+../include/linux/dynamic_debug.h:110:2: note: in expansion of macro 'DEFINE_DYNAMIC_DEBUG_METADATA_KEY'
+  DEFINE_DYNAMIC_DEBUG_METADATA_KEY(name, fmt, 0, 0)
+  ^
+../include/linux/dynamic_debug.h:124:2: note: in expansion of macro 'DEFINE_DYNAMIC_DEBUG_METADATA'
+  DEFINE_DYNAMIC_DEBUG_METADATA(descriptor, fmt);  \
+  ^
+../include/linux/printk.h:442:2: note: in expansion of macro 'dynamic_pr_debug'
+  dynamic_pr_debug(KLOG_MODNAME fmt, ##__VA_ARGS__)
+  ^
+../fs/super.c:448:6: note: in expansion of macro 'pr_debug'
+      pr_debug("VFS: inode=0x%p, ino=%d\n",
+      ^
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[3]: *** [../scripts/Makefile.build:334: security/keys/key.o] Error 127
+make[3]: *** Waiting for unfinished jobs....
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: fs/open.o] Error 127
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: fs/read_write.o] Error 127
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[3]: *** [../scripts/Makefile.build:334: security/keys/keyring.o] Error 127
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[3]: *** [../scripts/Makefile.build:334: security/keys/permission.o] Error 127
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[3]: *** [../scripts/Makefile.build:334: security/keys/request_key.o] Error 127
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[3]: *** [../scripts/Makefile.build:334: security/keys/user_defined.o] Error 127
+make[2]: *** [../scripts/Makefile.build:648: security/keys] Error 2
+make[1]: *** [/home/builder/tb8505f-kernel/Makefile:1089: security] Error 2
+/bin/sh: 1: /home/builder/tb8505f-kernel/../toolchains/aarch64-linux-android-4.9/bin/aarch64-linux-android-ld: not found
+make[2]: *** [../scripts/Makefile.build:334: fs/super.o] Error 127
+make[1]: *** [/home/builder/tb8505f-kernel/Makefile:1089: fs] Error 2
+make[1]: Leaving directory '/home/builder/tb8505f-kernel/out'
+make: *** [Makefile:152: sub-make] Error 2
+make: Leaving directory '/home/builder/tb8505f-kernel'
