@@ -1157,9 +1157,9 @@ unsigned long *aee_rr_rec_fiq_cache_step_pa(void)
 
 unsigned long *aee_rr_rec_mtk_cpuidle_footprint_pa(void)
 {
-	if (ram_console_buffer_pa)
+	/*if (ram_console_buffer_pa)
 		return (unsigned long *)&RR_LINUX_PA->mtk_cpuidle_footprint;
-	else
+	else*/
 		return NULL;
 }
 

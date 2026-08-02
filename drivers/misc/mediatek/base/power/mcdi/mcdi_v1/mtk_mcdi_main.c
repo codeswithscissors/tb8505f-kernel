@@ -658,6 +658,7 @@ int wfi_enter(int cpu)
 
 int mcdi_enter(int cpu)
 {
+	return 0;
 	int cluster_idx = cluster_idx_get(cpu);
 	int state = -1;
 	struct cpuidle_state *mcdi_sta;

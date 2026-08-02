@@ -541,3 +541,5 @@ CONFIG_ANDROID_PARANOID_NETWORK=n
 
 # Fix for docker unsafe procfs error
 CONFIG_USER_NS=y
+
+# CONFIG_CPU_IDLE is not set
